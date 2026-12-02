@@ -13,8 +13,6 @@ import "collection" as collection
 import "collection/maps" as maps
 import "strings"
 
-param service_name default "ecr.api"
-
 # Constants
 
 const = {
