@@ -92,8 +92,6 @@ aws_network_acl_violations = collection.reject(resources, func(res) {
 violations = aws_network_acl_rule_violations + aws_network_acl_violations
 
 message = const.message
-if blocked_ports contains 22 or blocked_ports contains 3389 {
-}
 summary = {
 	"policy_name": "ec2-network-acl",
 	"violations": map violations as _, v {
